@@ -1,4 +1,4 @@
-## Enhancements that could be added
+## Possible enhancements
 
 * [Sites] Support for Wordpress Multi Site install.
   * Haven't explored this yet - maybe it already works.
